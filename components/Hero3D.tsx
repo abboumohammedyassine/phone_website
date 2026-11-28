@@ -1,7 +1,7 @@
 "use client";
 
 import { Suspense, useMemo, useRef } from "react";
-import { Canvas, useFrame } from "@react-three/fiber";
+import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { Float, RoundedBox, Line } from "@react-three/drei";
 import * as THREE from "three";
 
@@ -82,6 +82,22 @@ function NetworkRing() {
   );
 }
 
+// Sur écran étroit (téléphone), la scène est réduite et placée en haut à droite
+// pour ne pas passer derrière le texte du héros. Sur grand écran : inchangé.
+function Scene() {
+  const width = useThree((state) => state.size.width);
+  const narrow = width < 768;
+  const scale = narrow ? 0.55 : 1;
+  const position: [number, number, number] = narrow ? [0.5, 1.35, 0] : [0, 0, 0];
+
+  return (
+    <group scale={scale} position={position}>
+      <Device />
+      <NetworkRing />
+    </group>
+  );
+}
+
 // active=false : le rendu est suspendu (héros hors écran) pour ne pas gaspiller batterie et CPU.
 export default function Hero3D({ active = true }: { active?: boolean }) {
   return (
@@ -90,13 +106,13 @@ export default function Hero3D({ active = true }: { active?: boolean }) {
         camera={{ position: [0, 0, 7], fov: 42 }}
         dpr={[1, 1.5]}
         frameloop={active ? "always" : "never"}
+        gl={{ powerPreference: "low-power" }}
       >
         <ambientLight intensity={0.5} />
         <pointLight position={[3, 3, 4]} intensity={40} color="#F2A63A" />
         <pointLight position={[-4, -2, 3]} intensity={25} color="#4DE8E0" />
         <Suspense fallback={null}>
-          <Device />
-          <NetworkRing />
+          <Scene />
         </Suspense>
       </Canvas>
     </div>
