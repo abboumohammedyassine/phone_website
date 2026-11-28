@@ -3,7 +3,7 @@ import { SITE_URL } from "@/lib/site";
 import type { MetadataRoute } from "next";
 
 // Les nouveaux produits entrent dans le sitemap sans redéploiement.
-export const revalidate = 3600;
+export const dynamic = "force-dynamic";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Lecture publique (clé anon, protégée par RLS) : le sitemap n'a pas besoin de service_role.

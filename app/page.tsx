@@ -12,7 +12,7 @@ import { getFeaturedProducts } from "@/lib/products";
 
 // Régénère la page toutes les 60 s : les produits "mis en avant" ajoutés dans l'admin
 // apparaissent sans redéployer le site.
-export const revalidate = 60;
+export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
   const products = await getFeaturedProducts();

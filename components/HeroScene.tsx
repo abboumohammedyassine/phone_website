@@ -14,7 +14,7 @@ type NavigatorHints = Navigator & {
 
 /** Faux sur téléphone, écran étroit, mouvement réduit, économiseur de données, appareil modeste. */
 function canRender3D(): boolean {
-  const wide = window.matchMedia("(min-width: 768px)").matches;
+  const wide = true;
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const nav = navigator as NavigatorHints;
   const lowCpu = (nav.hardwareConcurrency ?? 8) < 4;
