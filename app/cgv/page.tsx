@@ -1,7 +1,7 @@
 import { LegalPage, LegalSection } from "@/components/LegalPage";
 
 export const metadata = {
-  title: "Conditions Générales de Vente — Phone House Maghnia",
+  title: "Conditions Générales de Vente — Phone House Maghnia2",
 };
 
 export default function CgvPage() {
@@ -9,14 +9,14 @@ export default function CgvPage() {
     <LegalPage title="Conditions Générales de Vente" updatedAt="11 août 2026">
       <p>
         Les présentes Conditions Générales de Vente (CGV) régissent toute
-        commande passée sur le site Phone House Maghnia. En validant une commande, le
+        commande passée sur le site Phone House Maghnia2. En validant une commande, le
         client déclare les avoir lues et acceptées sans réserve.
       </p>
 
       <LegalSection title="1. Produits et prix">
         <p>
           Les prix affichés sont en dinars algériens (DZD), toutes taxes
-          comprises. Phone House Maghnia se réserve le droit de modifier ses prix à tout
+          comprises. Phone House Maghnia2 se réserve le droit de modifier ses prix à tout
           moment, sans effet sur les commandes déjà confirmées. Les visuels
           produits sont fournis à titre illustratif.
         </p>
@@ -69,7 +69,7 @@ export default function CgvPage() {
 
       <LegalSection title="7. Responsabilité">
         <p>
-          Phone House Maghnia ne saurait être tenu responsable des retards de livraison
+          Phone House Maghnia2 ne saurait être tenu responsable des retards de livraison
           imputables au transporteur, ni d&apos;une inexactitude dans les
           coordonnées fournies par le client.
         </p>

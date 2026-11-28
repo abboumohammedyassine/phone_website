@@ -46,7 +46,7 @@ export default function Navbar() {
             href="/"
             className="font-display text-xl font-700 transition-opacity hover:opacity-80"
           >
-            Phone House <span className="text-amber-500">Maghnia</span>
+            Phone House <span className="text-amber-500">Maghnia2</span>
           </Link>
 
           {/* Nav desktop */}

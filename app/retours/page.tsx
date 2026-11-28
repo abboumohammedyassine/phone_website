@@ -1,7 +1,7 @@
 import { LegalPage, LegalSection } from "@/components/LegalPage";
 
 export const metadata = {
-  title: "Politique de retour — Phone House Maghnia",
+  title: "Politique de retour — Phone House Maghnia2",
 };
 
 export default function RetoursPage() {

@@ -1,7 +1,7 @@
 import { LegalPage, LegalSection } from "@/components/LegalPage";
 
 export const metadata = {
-  title: "Livraison & délais — Phone House Maghnia",
+  title: "Livraison & délais — Phone House Maghnia2",
 };
 
 export default function LivraisonPage() {
@@ -9,7 +9,7 @@ export default function LivraisonPage() {
     <LegalPage title="Livraison & délais" updatedAt="11 août 2026">
       <LegalSection title="Zone de livraison">
         <p>
-          Phone House Maghnia livre sur l&apos;ensemble des 58 wilayas d&apos;Algérie via
+          Phone House Maghnia2 livre sur l&apos;ensemble des 58 wilayas d&apos;Algérie via
           Yalidine Express, en points de retrait (stopdesk) ou à domicile selon
           la disponibilité dans votre commune.
         </p>

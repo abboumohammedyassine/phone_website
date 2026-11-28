@@ -15,7 +15,7 @@ export async function generateMetadata({
   const title = `${product.name} — ${product.price.toLocaleString("fr-DZ")} DA`;
   const description =
     product.description ??
-    `${product.name} par ${product.brand}, disponible sur Phone House Maghnia. Livraison partout en Algérie, paiement à la livraison.`;
+    `${product.name} par ${product.brand}, disponible sur Phone House Maghnia2. Livraison partout en Algérie, paiement à la livraison.`;
   const image = product.images?.[0];
 
   return {

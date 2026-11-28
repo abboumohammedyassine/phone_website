@@ -13,7 +13,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-4 gap-y-1 px-4 py-2.5 sm:gap-x-6 sm:px-5 sm:py-3">
           <span className="order-1 min-w-0 flex-1 truncate font-mono text-[11px] uppercase tracking-widest text-steel-400 sm:flex-none sm:text-xs">
             <span className="sm:hidden">Phone House · Admin</span>
-            <span className="hidden sm:inline">Phone House Maghnia · Admin</span>
+            <span className="hidden sm:inline">Phone House Maghnia2 · Admin</span>
           </span>
 
           <nav

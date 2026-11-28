@@ -1,7 +1,7 @@
 import { LegalPage, LegalSection } from "@/components/LegalPage";
 
 export const metadata = {
-  title: "Garantie produits — Phone House Maghnia",
+  title: "Garantie produits — Phone House Maghnia2",
 };
 
 export default function GarantiePage() {
@@ -9,7 +9,7 @@ export default function GarantiePage() {
     <LegalPage title="Garantie produits" updatedAt="11 août 2026">
       <LegalSection title="Garantie légale">
         <p>
-          Tous les produits vendus sur Phone House Maghnia bénéficient de la garantie
+          Tous les produits vendus sur Phone House Maghnia2 bénéficient de la garantie
           légale de conformité, couvrant les défauts existants au moment de la
           livraison et non causés par une mauvaise utilisation.
         </p>

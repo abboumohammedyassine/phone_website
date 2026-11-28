@@ -22,26 +22,26 @@ const jetbrains = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL), // remplace par ton vrai domaine
   title: {
-    default: "Phone House Maghnia — Téléphones, PC & Accessoires en Algérie",
-    template: "%s | Phone House Maghnia",
+    default: "Phone House Maghnia2 — Téléphones, PC & Accessoires en Algérie",
+    template: "%s | Phone House Maghnia2",
   },
   description:
     "Achetez vos téléphones, PC portables, audio et accessoires en Algérie. Paiement à la livraison (COD) partout dans les 58 wilayas via Yalidine.",
   keywords: [
     "téléphone Algérie", "smartphone Algeria", "iPhone Algérie", "Samsung Algérie",
-    "PC portable Algérie", "livraison Algérie", "COD Algérie", "Phone House Maghnia",
+    "PC portable Algérie", "livraison Algérie", "COD Algérie", "Phone House Maghnia2",
   ],
   openGraph: {
     type: "website",
     locale: "fr_DZ",
-    siteName: "Phone House Maghnia",
-    title: "Phone House Maghnia — La tech livrée jusqu'à ta porte",
+    siteName: "Phone House Maghnia2",
+    title: "Phone House Maghnia2 — La tech livrée jusqu'à ta porte",
     description: "Téléphones, PC, audio et accessoires. Paiement à la livraison partout en Algérie.",
-    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Phone House Maghnia" }],
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Phone House Maghnia2" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Phone House Maghnia — La tech livrée jusqu'à ta porte",
+    title: "Phone House Maghnia2 — La tech livrée jusqu'à ta porte",
     description: "Paiement à la livraison partout en Algérie.",
   },
   robots: {

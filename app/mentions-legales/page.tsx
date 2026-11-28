@@ -1,7 +1,7 @@
 import { LegalPage, LegalSection } from "@/components/LegalPage";
 
 export const metadata = {
-  title: "Mentions légales — Phone House Maghnia",
+  title: "Mentions légales — Phone House Maghnia2",
 };
 
 export default function MentionsLegalesPage() {
@@ -9,8 +9,8 @@ export default function MentionsLegalesPage() {
     <LegalPage title="Mentions légales" updatedAt="11 août 2026">
       <LegalSection title="Éditeur du site">
         <p>
-          Le site Phone House Maghnia (phonehouse-maghnia.com) est édité par{" "}
-          <strong className="text-porcelain">Phone House Maghnia</strong>,
+          Le site Phone House Maghnia2 (phonehouse-maghnia.com) est édité par{" "}
+          <strong className="text-porcelain">Phone House Maghnia2</strong>,
           {" "}
           <span className="text-porcelain">auto-entrepreneur</span>,
           dont le siège est situé à{" "}
@@ -42,7 +42,7 @@ export default function MentionsLegalesPage() {
       <LegalSection title="Propriété intellectuelle">
         <p>
           L&apos;ensemble des contenus présents sur ce site (textes, images,
-          logos, structure, code) est la propriété de Phone House Maghnia ou de ses
+          logos, structure, code) est la propriété de Phone House Maghnia2 ou de ses
           fournisseurs, sauf mention contraire. Toute reproduction, totale ou
           partielle, sans autorisation préalable est interdite.
         </p>
